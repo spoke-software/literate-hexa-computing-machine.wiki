@@ -11,6 +11,7 @@ This section will record some of the implementation details discussed by the lea
 * npm
 * nodejs
 * typescript
+* ws (web sockets)
 
 ### Web-client
 * webpack
