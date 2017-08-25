@@ -1,7 +1,7 @@
 # Welcome to the literate-hexa-computing-machine wiki!
 
 ## Why?
-Because Dervasha went all  (╯°□°）╯︵ ┻━┻ on our game of Scrabble, we had to write an app to do the same thing.
+Because Dervasha went all  (╯°□°）╯︵ ┻━┻ on our game of Scrabble, we had to write an app to do the same thing. Definitely had nothing to do with Will leaving. ...Definitely. 
 
 
 ## Dev Summary
